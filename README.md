@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  ![Public](https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge) ![Size](https://img.shields.io/badge/Size-18KB-4A90E2?style=for-the-badge) ![MatinDeevv](https://img.shields.io/badge/Owner-MatinDeevv-6366f1?style=for-the-badge)
+  <img src="https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge" alt="Visibility"> <img src="https://img.shields.io/badge/18%20KB-4A90E2?style=for-the-badge" alt="Size"> <img src="https://img.shields.io/badge/MatinDeevv-6366f1?style=for-the-badge" alt="Owner">
 </p>
 
 <p align="center">
@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-![quantitative-finance](https://img.shields.io/badge/quantitative-finance-2E86AB?style=flat-square) ![stdlib-only](https://img.shields.io/badge/stdlib-only-2E86AB?style=flat-square) ![backtesting](https://img.shields.io/badge/backtesting-2E86AB?style=flat-square) ![deterministic](https://img.shields.io/badge/deterministic-2E86AB?style=flat-square) ![zero-dependencies](https://img.shields.io/badge/zero-dependencies-2E86AB?style=flat-square)
+<img src="https://img.shields.io/badge/quantitative-finance-2E86AB?style=flat-square" alt="quantitative-finance"> <img src="https://img.shields.io/badge/stdlib-only-2E86AB?style=flat-square" alt="stdlib-only"> <img src="https://img.shields.io/badge/backtesting-2E86AB?style=flat-square" alt="backtesting"> <img src="https://img.shields.io/badge/deterministic-2E86AB?style=flat-square" alt="deterministic"> <img src="https://img.shields.io/badge/zero-dependencies-2E86AB?style=flat-square" alt="zero-dependencies">
 </p>
 
 <p align="center">
-![Python 3.10+](https://img.shields.io/badge/Python-3-10%2B-2E86AB?style=for-the-badge) ![Zero external deps](https://img.shields.io/badge/Zero-external-deps-2E86AB?style=for-the-badge) ![typed](https://img.shields.io/badge/typed-2E86AB?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge)
+<img src="https://img.shields.io/badge/Python%203%2E10%2B-2E86AB?style=for-the-badge" alt="Python 3.10+"> <img src="https://img.shields.io/badge/Zero%20external%20deps-2E86AB?style=for-the-badge" alt="Zero external deps">
+<img src="https://img.shields.io/badge/Python-2E86AB?style=for-the-badge" alt="Python">
 </p>
 
 ---
@@ -40,7 +40,7 @@
 
 ## 📖 Overview
 
-A deterministic, dependency-free quantitative trading research engine. Complete module separation (engine, models, metrics, data, strategies, optimizer, walkforward, dashboard), fully typed, zero external dependencies.
+A deterministic, dependency-free quantitative trading research engine. Complete module separation, fully typed, zero external dependencies.
 
 > This repository is part of the **MatinDeevv GitHub Portfolio** and has been professionally audited and scored as part of a comprehensive 52-repository portfolio review.
 
@@ -48,25 +48,34 @@ A deterministic, dependency-free quantitative trading research engine. Complete 
 
 ## ✨ Features
 
-### ✅ Zero dependencies
-Stdlib only — nothing to install
 
-### ✅ Module separation
-Engine, models, metrics, data, strategies, optimizer, walkforward, dashboard
+<div class="feature-card">
+  <strong>✅ Zero dependencies</strong><br>
+  Stdlib only — nothing to install
+</div>
 
-### ✅ Fully typed
-Finite-value metric guarantees
+<div class="feature-card">
+  <strong>✅ Module separation</strong><br>
+  Engine, models, metrics, data, strategies, optimizer, walkforward
+</div>
 
-### ✅ Complete metrics
-Total return, Sharpe, Sortino, max drawdown, profit factor, expectancy, win rate
+<div class="feature-card">
+  <strong>✅ Fully typed</strong><br>
+  Finite-value metric guarantees
+</div>
+
+<div class="feature-card">
+  <strong>✅ Complete metrics</strong><br>
+  Total return, Sharpe, Sortino, max drawdown, profit factor
+</div>
 
 ---
 
 ## 🛠️ Tech Stack
 
-![Python 3.10+](https://img.shields.io/badge/Python-3-10%2B-2E86AB?style=for-the-badge) ![Zero external deps](https://img.shields.io/badge/Zero-external-deps-2E86AB?style=for-the-badge) ![typed](https://img.shields.io/badge/typed-2E86AB?style=for-the-badge)
+<img src="https://img.shields.io/badge/Python%203%2E10%2B-2E86AB?style=for-the-badge" alt="Python 3.10+"> <img src="https://img.shields.io/badge/Zero%20external%20deps-2E86AB?style=for-the-badge" alt="Zero external deps">
 
-![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge)
+<img src="https://img.shields.io/badge/Python-2E86AB?style=for-the-badge" alt="Python">
 
 ---
 
@@ -167,5 +176,5 @@ All Rights Reserved. Internal use only.
 
 <p align="center">
   <b>Built with ⚡ for the MatinDeevv portfolio</b><br>
-  <a href="https://github.com/MatinDeevv">🔗 View all repositories</a> • <a href="https://github.com/MatinDeevv?tab=repositories&q=&type=private&sort=updated">📊 Portfolio Overview</a>
+  <a href="https://github.com/MatinDeevv">🔗 View all repositories</a>
 </p>
